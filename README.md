@@ -51,7 +51,7 @@ Each service uses an in-memory `HashMap` for $O(1)$ record lookups, enforces uni
 3. Select **Run As > JUnit Test** (or **Coverage As > JUnit Test** to inspect line and branch coverage).
 
 ## Reflection & Key Takeaways
-* **Ensuring Code Meets Requirements:** Mapping every requirement directly to isolated positive, negative, and exact-boundary tests caught subtle off-by-one gaps and prevented validation logic from drifting apart by delegating constructor checks directly to setters.
+* **Ensuring Code Meets Requirements:** Mapping every requirement directly to isolated positive, negative, and exact boundary tests caught subtle off-by-one gaps and prevented validation logic from drifting apart by delegating constructor checks directly to setters.
 * **Designing Reliable Software:** Automated unit tests alone are not a full production release gate. Even at 100% unit coverage, peer review highlighted additional hardening opportunities—such as organizing classes into explicit Java packages, adding deletion-isolation tests, and standardizing defensive copies across all getter methods.
 * **Adopting a Testing Mindset:** Moving from happy-path testing to actively trying to break the code—such as testing whether external `Date` mutations could bypass validation—reinforces that quality is built continuously alongside the code, not tacked on at the end.
 
